@@ -11,4 +11,4 @@ FINANÇAS DO NEGÓCIO — como instalar
    - iPhone/iPad (Safari): Partilhar > "Adicionar ao ecrã principal".
 
 Os dados ficam guardados em cada dispositivo (não sincronizam entre PC, telemóvel e tablet).
-Para atualizar a app: substitua o index.html e mude o nome da cache em sw.js (financas-v1 > financas-v2).
+Para atualizar a app: substitua o index.html e mude o nome da cache em sw.js (financas-v2 > financas-v3).

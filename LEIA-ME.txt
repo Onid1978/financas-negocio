@@ -1,0 +1,14 @@
+FINANÇAS DO NEGÓCIO — como instalar
+
+1) Publicar (GitHub Pages)
+   - Crie um repositório (ex.: financas-negocio) e carregue TODOS os ficheiros e a pasta icons/ para a raiz.
+   - Settings > Pages > Deploy from a branch > main / (root).
+   - Abra https://onid1978.github.io/financas-negocio/ (ou o nome que escolheu).
+
+2) Instalar
+   - PC (Chrome/Edge): ícone de instalar na barra de endereço, ou menu > "Instalar Finanças do Negócio".
+   - Android (Chrome): menu > "Instalar aplicação" / "Adicionar ao ecrã principal".
+   - iPhone/iPad (Safari): Partilhar > "Adicionar ao ecrã principal".
+
+Os dados ficam guardados em cada dispositivo (não sincronizam entre PC, telemóvel e tablet).
+Para atualizar a app: substitua o index.html e mude o nome da cache em sw.js (financas-v1 > financas-v2).
